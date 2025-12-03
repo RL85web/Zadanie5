@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Простой сайт без JavaScript</title>
+    <link rel="stylesheet" href="osnavnoy.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="free-icon-beagle-4843813.png"></href=></img>
+                    <span>Наши питомцы</span>
+                </div>
+
+                <!-- Навигация -->
+                <nav class="navigation">
+                    <!-- Чекбокс для бургер-меню -->
+                    <input type="checkbox" id="burger-toggle" class="burger-checkbox">
+                    <label for="burger-toggle" class="burger-button">
+                        <span class="burger-line"></span>
+                        <span class="burger-line"></span>
+                        <span class="burger-line"></span>
+                    </label>
+
+                    <ul class="nav-menu">
+                        <li><a href="#home" class="nav-link">Главная</a></li>
+                        <li><a href="#dog" class="nav-link">Галерея</a></li>
+                        <li><a href="#adres" class="nav-link">Где мы живём</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Герой секция -->
+        <section class="hero-section" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Собака - наш верный друг</h1>
+                    <p class="hero-text">У нас ещё нет слова, которое могло бы выразить одновременно самоотверженность,
+                        смелость и ум - все те великолепные качества, которыми обладает собака. (К.Г.Паустовский)</p>
+                    <a href="#about" class="hero-button">Узнать больше</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Факты -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <h2 class="section-title">Факты про собак</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="photo_2025-12-03_16-54-30.jpg" alt="Собака" class="about-img">
+                    </div>
+                    <div class="about-text">
+                        <p>- Собаки учат нас быть искренними.</p>
+                        <p>- Собаке всё равно, бедный ты или богатый, образованный или неграмотный. отдай её своё
+                            сердце, и она ответит тебе тем же.</p>
+                        <p>- Собака - не только друг человека, некоторым она ещё и мать.</p>
+                        <p>- Собачье счастье не только в том, что тебя любят. Оно в том, что без тебя не могут обойтись.
+                        </p>
+                        <p>- Собаки отдают нам себя целиком. Мы - центр их вселенной. Мы - фокус их любви, веры и
+                            доверия. Несомненно, это лучшая из когда-либо заключённых человеком сделок.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Жизнь собаки -->
+        <section class="dog-live" id="dog">
+            <div class="container">
+                <h2 class="section-title">Жизнь нашей собаки</h2>
+                <div class="card-container">
+                    <div class="dog-card">
+                        <div class="dog-icon">
+                            <img src="photo_2025-12-03_17-40-07.jpg" class="foto_card1"></img>
+                        </div>
+                        <h3 class="dog-title">Кличка</h3>
+                        <p class="card-text">Наша собака породы бигль, девочка по кличке ЛуЛу))</p>
+                    </div>
+
+                    <div class="dog-card">
+                        <div class="dog-icon">
+                            <img src="photo_2025-12-03_17-59-35.jpg" class="foto_card2"></img>
+                        </div>
+                        <h3 class="dog-title">Активность</h3>
+                        <p class="card-text">Очень активная и игривая собака. Знает и выполняет очень много команд.
+                        </p>
+                    </div>
+
+                    <div class="dog-card">
+                        <div class="dog-icon">
+                            <img src="photo_2025-12-03_18-02-09.jpg" class="foto_card3"></img>
+                        </div>
+                        <h3 class="dog-title">Прогулка</h3>
+                        <p class="card-text">ЛуЛу любит по-долгу гулять на свежем воздухе, бегать по лесным тропинкам.
+                            Т.к. это охотничья порода, всегда что-нибудь выслеживает и вынюхивает.</p>
+                    </div>
+
+                    <div class="dog-card">
+                        <div class="dog-icon">
+                            <img src="photo_2025-12-03_18-16-59.jpg" class="foto_card4"></img>
+                        </div>
+                        <h3 class="dog-title">Отдых</h3>
+                        <p class="card-text">И конечно после долгих прогулок - заслуженный отдых!))</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Футер -->
+        <footer class="footer" id="adres">
+            <h2>г.Светлый Калининградской области</h2>
+            <p>Следите за историей ЛуЛу на нашей страничке</p>
+        </footer>
+</body>
+
+</html>
